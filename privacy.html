@@ -11,8 +11,8 @@
 
 <section id="zh">
 <h1>AstraSolve 隱私權政策</h1>
-<p>開發者：Kyle Kao ・ 生效日期：2026-12-13</p>
-<p><strong>AstraSolve 沒有帳號。照片在你的裝置上解析，App 不會自行把照片傳給我們或任何第三方。</strong>我們只收集當機與錯誤診斷資料，用來修正問題，不包含照片與位置（見「當機與錯誤診斷」）。免費版的「看廣告換一組」使用 Google AdMob 播放廣告，Google 會收集播放廣告所需的資料（見「廣告」）。只有你主動「回報問題」並親自寄出信件時，我們才會收到照片與解析紀錄（見下方）。</p>
+<p>開發者：Chih Kai Kao ・ 生效日期：2026-12-23</p>
+<p><strong>AstraSolve 沒有帳號。照片在你的裝置上解析，App 不會自行把照片傳給我們或任何第三方。</strong>我們只收集當機、少數程式錯誤診斷與基本工作階段統計，用來維護穩定度與修正問題，不包含照片與位置（見「當機、錯誤診斷與工作階段統計」）。免費版的「看廣告換一組」使用 Google AdMob 播放廣告，Google 會收集載入與播放廣告（含確認同意設定）所需的資料（見「廣告」）。只有你主動「回報問題」並親自寄出信件時，我們才會收到照片與解析紀錄（見下方）。</p>
 <h2>照片與照片中的資訊</h2>
 <p>你透過系統照片選擇器挑選照片，App 只能取得你選的那一張。為了辨識星空，App 會在裝置上讀取影像，以及照片內附的資訊（例如拍攝時間、拍攝地點、方位、手機姿態與鏡頭焦距）。這些資訊只在裝置上用於解析，除非你主動回報問題，否則不會傳送出去。</p>
 <h2>保存與分享</h2>
@@ -22,8 +22,8 @@
 <li>分享時會在 App 的暫存資料夾產生圖片，下次分享時清除，系統也可能自行清除。</li>
 <li>分享出去的圖片由你選擇的對象或服務處理，適用其隱私權政策。</li>
 </ul>
-<h2>當機與錯誤診斷</h2>
-<p>App 使用 Google 的 Firebase Crashlytics 收集當機報告，以及少數幾種程式錯誤（例如照片讀取、保存或分享失敗）的錯誤代碼，只用來找出並修正問題。內容包括：發生問題的程式位置、錯誤代碼、App 版本、iPhone 型號與 iOS 版本、發生前的操作步驟名稱（例如「選擇照片」「開始解析」），以及 Firebase 產生的一組安裝識別碼。</p>
+<h2>當機、錯誤診斷與工作階段統計</h2>
+<p>App 使用 Google 的 Firebase Crashlytics（含 Firebase Sessions）收集當機報告、少數幾種程式錯誤（例如照片讀取、保存或分享失敗）的錯誤代碼，以及<strong>每次開啟 App（或自背景閒置一段時間後返回）時傳送的基本工作階段開始統計</strong>（即使沒有當機或錯誤、包含已購買完整版的使用者，用來計算無當機率與穩定度），只用來找出並修正問題。內容包括：工作階段開始事件、發生問題的程式位置、錯誤代碼、App 版本、iPhone 型號與 iOS 版本、發生前的操作步驟名稱（例如「選擇照片」「開始解析」），以及 Firebase 產生的一組安裝識別碼。</p>
 <ul>
 <li>不包含照片、拍攝地點、照片內附的資訊、解析結果或錯誤訊息全文。</li>
 <li>不與你的身分連結，不用於廣告或追蹤。</li>
@@ -33,14 +33,14 @@
 <h2>廣告</h2>
 <p>免費版只在你按下「換一組」時播放一段獎勵式廣告，由 Google AdMob 提供。其他畫面沒有廣告，解析、保存與分享也不需要看廣告。</p>
 <ul>
-<li>我們只請求<strong>非個人化廣告</strong>：廣告不會依你的興趣或其他 App 的使用紀錄挑選。App 不會要求「允許追蹤」，也不會讀取廣告識別碼（IDFA）。</li>
-<li>如果你在歐洲經濟區、英國或瑞士，第一次要播放廣告前會看到 Google 的同意表單，由你決定是否同意。之後隨時可以在 App 的「關於 → 廣告隱私選項」更改或撤回。</li>
-<li>播放廣告時，Google 會收集裝置與連線資訊，例如 IP 位址推算的大略位置、裝置與系統資訊、廣告的互動與成效、當機與診斷資料，用於顯示廣告、防範詐欺與統計。這些資料由 Google 處理，適用 Google 的政策：<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴的網站或應用程式上的資訊</a>、<a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
+<li>我們只請求<strong>非個人化廣告</strong>：廣告不會依你的興趣或其他 App 的使用紀錄挑選。App 不會要求「允許追蹤」、不會讀取廣告識別碼（IDFA），也已於 SDK 層級停用跨工作階段的第一方識別碼與個人化處理。</li>
+<li>如果你在歐洲經濟區、英國或瑞士，第一次要載入廣告前會看到 Google 的同意表單，由你決定是否同意。開啟「關於」頁時，免費版（以及曾在免費版回答過同意表單的完整版使用者）會向 Google 查詢是否需要顯示「廣告隱私選項」入口；你可以隨時在「關於 → 廣告隱私選項」更改或撤回。</li>
+<li>確認廣告同意狀態、顯示同意表單，或預載與播放廣告時，Google 會依情境收集裝置與連線資訊。其中，確認同意狀態與顯示表單階段僅由 Google 的同意元件（UMP）收集大略位置、效能與產品互動資料，用於判斷與記錄同意設定；預載或播放廣告時，Google 另會收集裝置識別與系統資訊、廣告互動與成效，以及當機、效能與其他診斷資料，用於顯示廣告、防範詐欺與統計。<strong>依 Google 的隱私申報與政策，在預載與播放廣告時，Google 可能將大略位置、裝置識別資訊、產品互動與廣告資料關聯到你的裝置或使用者</strong>（對應 App Store 隱私標籤中標示的「與你的身分連結」），但本 App 不會取得你的個人身分，也不會用於跨 App 追蹤。這些資料由 Google 處理，適用 Google 的政策：<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴的網站或應用程式上的資訊</a>、<a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
 <li>廣告不會取得你的照片或解析結果。</li>
-<li>購買完整版後就不會再出現廣告。</li>
+<li>購買完整版後就不會再載入或播放廣告；以已解鎖狀態啟動 App 時，不會初始化廣告 SDK（Google AdMob）。</li>
 </ul>
 <h2>購買完整版</h2>
-<p>購買與恢復購買由 Apple 的 App Store 處理，我們不會取得你的付款資訊或 Apple 帳號。App 會向 App Store 確認你是否已購買完整版。</p>
+<p>購買與恢復購買由 Apple 的 App Store 處理，我們不會取得你的付款資訊或 Apple 帳號。App 會向 App Store 確認你是否已購買完整版；未購買時開啟「關於」頁，也會向 App Store 查詢目前的商品價格。</p>
 <h2>回報問題</h2>
 <p>在結果畫面按下「回報問題」，App 會準備一封寄給我們的信。只有你親自寄出時，我們才會收到：</p>
 <ul>
@@ -54,12 +54,18 @@
 <ul>
 <li>你是否看過新手教學。</li>
 <li>免費版中你按過「換一組」的照片：每張只記一筆<strong>照片指紋</strong>（由照片檔案算出的一串代碼，無法還原成照片）和目前這組目標，讓你重新開啟同一張照片時看到同一組。最多 500 筆，滿了會刪掉最久沒用的。不會儲存照片，也不會上傳。</li>
-<li>你在廣告同意表單的選擇（由 Google 的元件儲存）。</li>
-<li>還沒送出的當機報告（送出後刪除）。</li>
+<li>你在廣告同意表單的選擇（由 Google 的元件儲存），以及你是否回答過同意表單的紀錄（讓你在購買完整版後，仍可透過「關於 → 廣告隱私選項」更改或撤回）。</li>
+<li>還沒送出的當機與錯誤診斷報告（送出後刪除），以及診斷與廣告元件的安裝識別碼與設定快取。</li>
 </ul>
 <p>刪除 App 即一併移除。</p>
 <h2>網路連線</h2>
-<p>解析在裝置上完成，沒有網路也能使用。App 只在這些時候連線：傳送當機與錯誤診斷；免費版開啟保存預覽時預先載入「換一組」的廣告（第一次會先確認是否需要顯示同意表單）；按下「換一組」播放廣告；購買或恢復完整版時連到 App Store。</p>
+<p>解析在裝置上完成，沒有網路也能使用。App 只在這些時候連線：</p>
+<ul>
+<li>開啟 App（或自背景閒置一段時間後返回）時向 Firebase 傳送基本工作階段統計（計算穩定度）與更新診斷設定，以及在發生當機或少數程式錯誤時傳送診斷資料。</li>
+<li>開啟 App 時確認 App Store 購買權益；未購買時開啟「關於」頁向 App Store 查詢商品價格，以及按下購買或恢復完整版時連到 App Store。</li>
+<li>開啟「關於」頁時，免費版（以及曾在免費版回答過廣告同意表單的完整版使用者）向 Google 查詢是否需要顯示「廣告隱私選項」，以及你點擊該選項時開啟表單。</li>
+<li>免費版開啟保存預覽（目標超過 3 個）時，先向 Google 確認廣告同意狀態（必要時顯示同意表單）並預先載入「換一組」的非個人化廣告；按下「換一組」時播放廣告（過期或同意變更時會先重新載入），播完後若仍為免費版會預載下一支，載入失敗點「重試」時也會重新載入（若離開保存預覽，會取消尚未跳出的同意表單與尚未送出的廣告請求）。</li>
+</ul>
 <h2>其他服務</h2>
 <ul>
 <li>Apple 可能依你的系統設定收集當機與使用資訊；透過 TestFlight 測試時，你提交的回饋會經由 Apple 提供給開發者。</li>
@@ -77,8 +83,8 @@
 
 <section id="en" lang="en">
 <h1>AstraSolve Privacy Policy</h1>
-<p>Developer: Kyle Kao ・ Effective date: 2026-12-13</p>
-<p><strong>AstraSolve has no accounts. Photos are analyzed on your device, and the app never sends them to us or to any third party on its own.</strong> We collect only crash and error diagnostics to fix problems; they contain no photos or location (see "Crash and error diagnostics"). In the free version, "Reroll" plays an ad from Google AdMob, and Google collects the data needed to serve it (see "Ads"). We receive a photo and a solve log only when you choose "Report Problem" and send the email yourself (see below).</p>
+<p>Developer: Chih Kai Kao ・ Effective date: 2026-12-23</p>
+<p><strong>AstraSolve has no accounts. Photos are analyzed on your device, and the app never sends them to us or to any third party on its own.</strong> We collect only crash reports, limited error diagnostics and basic session statistics to maintain stability and fix problems; they contain no photos or location (see "Crash, error diagnostics and session statistics"). In the free version, "Reroll" plays an ad from Google AdMob, and Google collects the data needed to load and serve ads, including checking consent settings (see "Ads"). We receive a photo and a solve log only when you choose "Report Problem" and send the email yourself (see below).</p>
 <h2>Photos and the information in them</h2>
 <p>You choose photos with the system photo picker, so the app only receives the one you select. To identify the sky, the app reads the image and the information stored in it (such as capture time, location, compass direction, device orientation and focal length). This is used only on your device and is not transmitted unless you report a problem.</p>
 <h2>Saving and sharing</h2>
@@ -88,8 +94,8 @@
 <li>Sharing creates an image in the app's temporary folder. It is removed the next time you share, and the system may also remove it.</li>
 <li>Images you share are handled by the recipient or service you choose, under their privacy policy.</li>
 </ul>
-<h2>Crash and error diagnostics</h2>
-<p>The app uses Google's Firebase Crashlytics to collect crash reports and error codes for a few kinds of failures (such as failing to load, save or share a photo), only to find and fix problems. A report includes where in the code the problem happened, the error code, the app version, your iPhone model and iOS version, the names of the steps before it (such as "photo selected" or "solve started"), and an installation identifier generated by Firebase.</p>
+<h2>Crash, error diagnostics and session statistics</h2>
+<p>The app uses Google's Firebase Crashlytics (including Firebase Sessions) to collect crash reports, error codes for a few kinds of failures (such as failing to load, save or share a photo), and <strong>basic session-start statistics each time you open the app (or return after a period in the background)</strong> (even when no crash or error occurs, including for full-version users, to measure crash-free stability), only to find and fix problems. This includes session-start events, where in the code a problem happened, error codes, the app version, your iPhone model and iOS version, the names of the steps before a problem (such as "photo selected" or "solve started"), and an installation identifier generated by Firebase.</p>
 <ul>
 <li>Reports never include photos, shooting location, photo metadata, solve results or full error messages.</li>
 <li>They are not linked to your identity and are not used for advertising or tracking.</li>
@@ -99,14 +105,14 @@
 <h2>Ads</h2>
 <p>The free version plays one rewarded ad only when you tap "Reroll". No other screen shows ads, and solving, saving and sharing never require watching one.</p>
 <ul>
-<li>We request <strong>non-personalized ads only</strong>: ads are not chosen based on your interests or your activity in other apps. The app does not ask for permission to track you and does not read the advertising identifier (IDFA).</li>
-<li>If you are in the EEA, the UK or Switzerland, Google's consent form appears before the first ad so you can choose whether to consent. You can change or withdraw your choice at any time in the app under About → Ad Privacy Options (廣告隱私選項).</li>
-<li>When an ad is shown, Google collects device and connection information, such as an approximate location derived from your IP address, device and system information, ad interactions and performance, and crash and diagnostic data, to serve ads, prevent fraud and measure results. This data is handled by Google under its policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li>We request <strong>non-personalized ads only</strong>: ads are not chosen based on your interests or your activity in other apps. The app does not ask for permission to track you, does not read the advertising identifier (IDFA), and disables Google's cross-session first-party ID and SDK-level personalization.</li>
+<li>If you are in the EEA, the UK or Switzerland, Google's consent form appears before the first ad is loaded so you can choose whether to consent. When you open About, the free version (and full-version users who previously answered the consent form) checks with Google whether to show the "Ad Privacy Options" entry; you can change or withdraw your choice at any time under About → Ad Privacy Options (廣告隱私選項).</li>
+<li>When checking ad consent status, showing the consent form, or preloading or showing an ad, Google collects device and connection information depending on the step. While checking consent or showing the consent form, Google's consent component (UMP) collects approximate location, performance and product interaction data solely to determine and record your consent choice. When an ad is preloaded or shown, Google also collects device identifiers and system information, ad interactions and performance, and crash, performance and other diagnostic data to serve ads, prevent fraud and measure results. <strong>Under Google's policies and privacy disclosures, when preloading or showing ads Google may associate approximate location, device identifier, product interaction and advertising data with your device or user</strong> (reflected as "Data Linked to You" on our App Store privacy label), although AstraSolve itself does not receive your identity and does not use data for cross-app tracking. This data is handled by Google under its policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 <li>Ads never receive your photos or solve results.</li>
-<li>After you buy the full version, no ads are shown.</li>
+<li>After you buy the full version, no further ads are loaded or shown, and when the app launches in the unlocked state the Google AdMob SDK is not initialized.</li>
 </ul>
 <h2>Buying the full version</h2>
-<p>Purchases and restores are handled by Apple's App Store. We never receive your payment details or Apple Account. The app checks with the App Store whether you own the full version.</p>
+<p>Purchases and restores are handled by Apple's App Store. We never receive your payment details or Apple Account. The app checks with the App Store whether you own the full version, and when you have not yet unlocked it, opening About also queries the App Store for the current product price.</p>
 <h2>Reporting a problem</h2>
 <p>When you tap "Report Problem" on a result, the app prepares an email to us. We receive the following only if you send it yourself:</p>
 <ul>
@@ -120,12 +126,18 @@
 <ul>
 <li>Whether you have seen the introduction.</li>
 <li>In the free version, for each photo you have rerolled: a <strong>photo fingerprint</strong> (a code computed from the photo file that cannot be turned back into the photo) and the current set of targets, so the same photo shows the same set when you open it again. Up to 500 entries; the least recently used is removed when full. Photos are never stored or uploaded.</li>
-<li>Your choice in the ad consent form (stored by Google's component).</li>
-<li>Crash reports that have not been sent yet (deleted once sent).</li>
+<li>Your choice in the ad consent form (stored by Google's component), and a flag noting whether you have answered the consent form (so About → Ad Privacy Options remains available if you later buy the full version).</li>
+<li>Unsent crash and error diagnostic reports (deleted once sent), along with installation identifiers and configuration caches stored by the diagnostic and ad SDKs.</li>
 </ul>
 <p>Deleting the app removes this data.</p>
 <h2>Network use</h2>
-<p>Solving happens on your device and works without a network connection. The app goes online only to send crash and error diagnostics; to preload the "Reroll" ad when you open the save preview in the free version (the first time, it also checks whether the consent form is needed); to play that ad when you tap "Reroll"; and to reach the App Store when you buy or restore the full version.</p>
+<p>Solving happens on your device and works without a network connection. The app goes online only in these cases:</p>
+<ul>
+<li>On app launch (or when returning after a period in the background), to send basic session-start statistics to Firebase (for stability metrics) and refresh diagnostic settings, and to send crash or limited error diagnostics when a problem occurs.</li>
+<li>On app launch, to check App Store purchase entitlements; when opening About without the full version, to query the product price from the App Store; and when buying or restoring the full version.</li>
+<li>When opening About, for free-tier users (or full-version users who previously answered the ad consent form), to check with Google whether "Ad Privacy Options" should be shown, and when opening that form.</li>
+<li>When opening the save preview in the free version (with more than 3 targets), to check ad consent with Google (showing the consent form if required) and preload a non-personalized "Reroll" ad; when tapping "Reroll" to play it (reloading first if the ad has expired or consent changed), preloading the next ad after playback if still on the free tier, and reloading if you tap "Retry" after a load failure (closing the save preview cancels any consent prompt or ad request that has not yet been sent).</li>
+</ul>
 <h2>Other services</h2>
 <ul>
 <li>Apple may collect crash and usage information according to your system settings. If you test through TestFlight, feedback you submit is passed to the developer by Apple.</li>
