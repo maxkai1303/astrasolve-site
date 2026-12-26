@@ -3,3 +3,5 @@ body { margin: 0 auto; max-width: 42rem; padding: 2rem 1.25rem; background: #0A0
        font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif; }
 h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
 a { color: #B297D7; } nav { font-size: .9rem; } hr { border: 0; border-top: 1px solid #2A3150; margin: 3rem 0; }
+section[lang="ja"] { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; }
+section[lang="ja"] h1 { word-break: keep-all; }
